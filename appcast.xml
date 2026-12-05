@@ -2,18 +2,18 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Atualizações do Trevo</title>
-        <link>https://github.com/luadejour/trevo-releases/releases</link>
+        <link>https://github.com/luanove/trevo-releases/releases</link>
         <description>Atualizações do Trevo para macOS.</description>
         <language>pt-BR</language>
         <item>
             <title>1.2.5</title>
             <pubDate>Thu, 03 Dec 2026 14:15:01 -0300</pubDate>
-            <link>https://github.com/luadejour/trevo-releases/releases</link>
+            <link>https://github.com/luanove/trevo-releases/releases</link>
             <sparkle:version>57</sparkle:version>
             <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/luadejour/trevo-releases/releases/download/v1.2.5/Trevo-1.2.5-update.zip" length="8434408" type="application/octet-stream" sparkle:edSignature="vC0y1bJbl5tnvBKRQj1cpxoyY1mMsEoDGWNDNKE2fcyVzyYCu3wmsicOWwqSyMcDldCaVSwNZLKoKew9k+bwCA=="/>
+            <enclosure url="https://github.com/luanove/trevo-releases/releases/download/v1.2.5/Trevo-1.2.5-update.zip" length="8434408" type="application/octet-stream" sparkle:edSignature="vC0y1bJbl5tnvBKRQj1cpxoyY1mMsEoDGWNDNKE2fcyVzyYCu3wmsicOWwqSyMcDldCaVSwNZLKoKew9k+bwCA=="/>
         </item>
     </channel>
 </rss>
