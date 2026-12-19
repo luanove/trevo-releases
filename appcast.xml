@@ -6,14 +6,14 @@
         <description>Atualizações do Trevo para macOS.</description>
         <language>pt-BR</language>
         <item>
-            <title>1.2.9</title>
-            <pubDate>Thu, 17 Dec 2026 12:01:57 -0300</pubDate>
+            <title>1.3.0</title>
+            <pubDate>Sat, 19 Dec 2026 16:40:54 -0300</pubDate>
             <link>https://github.com/luanove/trevo-releases/releases</link>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>1.2.9</sparkle:shortVersionString>
+            <sparkle:version>62</sparkle:version>
+            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/luanove/trevo-releases/releases/download/v1.2.9/Trevo-1.2.9-update.zip" length="8437664" type="application/octet-stream" sparkle:edSignature="KYW0dtxC8zQfQ6HZr9D6fOYBvxX17Sex5sRaNsP4zasTHvs7tNPlrEQn2sp9RBn7Vz0ZBoqiAIdZWQY9K3sUCA=="/>
+            <enclosure url="https://github.com/luanove/trevo-releases/releases/download/v1.3.0/Trevo-1.3.0-update.zip" length="8453448" type="application/octet-stream" sparkle:edSignature="BWfEpFGyiwVPYbssDz+9/FsqYL76hyOuGnXE5UGUSW3RAR4hEYMJ+wHypI0IK7chUei3rPWAUvzhIfA+A7vkCg=="/>
         </item>
     </channel>
 </rss>
